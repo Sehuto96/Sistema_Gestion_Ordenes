@@ -1,0 +1,389 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{34F8FDC3-D3A1-46C8-BD29-0755DCB6D981}|TecnicentroApp.UI\\TecnicentroApp.UI.csproj|c:\\users\\sehut\\onedrive\\desktop\\sistema_gestion_infomes2\\tecnicentroapp.ui\\tecnicentroapp.ui\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{34F8FDC3-D3A1-46C8-BD29-0755DCB6D981}|TecnicentroApp.UI\\TecnicentroApp.UI.csproj|solutionrelative:tecnicentroapp.ui\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F8FDC3-D3A1-46C8-BD29-0755DCB6D981}|TecnicentroApp.UI\\TecnicentroApp.UI.csproj|C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\tecnicentroapp.ui\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{34F8FDC3-D3A1-46C8-BD29-0755DCB6D981}|TecnicentroApp.UI\\TecnicentroApp.UI.csproj|solutionrelative:tecnicentroapp.ui\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F8FDC3-D3A1-46C8-BD29-0755DCB6D981}|TecnicentroApp.UI\\TecnicentroApp.UI.csproj|C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\tecnicentroapp.ui\\views\\ordenes\\detalle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34F8FDC3-D3A1-46C8-BD29-0755DCB6D981}|TecnicentroApp.UI\\TecnicentroApp.UI.csproj|solutionrelative:tecnicentroapp.ui\\views\\ordenes\\detalle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{017C4305-C14D-4286-9D36-C0788F67A215}|CapaDatos\\CapaDatos.csproj|C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\capadatos\\ordendatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{017C4305-C14D-4286-9D36-C0788F67A215}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\ordendatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F8FDC3-D3A1-46C8-BD29-0755DCB6D981}|TecnicentroApp.UI\\TecnicentroApp.UI.csproj|C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\tecnicentroapp.ui\\controllers\\ordenescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34F8FDC3-D3A1-46C8-BD29-0755DCB6D981}|TecnicentroApp.UI\\TecnicentroApp.UI.csproj|solutionrelative:tecnicentroapp.ui\\controllers\\ordenescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F25E062-9A16-4560-9991-909373A7B56D}|CapaNegocio\\CapaNegocio.csproj|C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\capanegocio\\ordennegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F25E062-9A16-4560-9991-909373A7B56D}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\ordennegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5B3CAE3-6AEC-4802-B35D-DEE3AE01B9FF}|CapaEntidad\\CapaEntidad.csproj|C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\capaentidad\\ordenentidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5B3CAE3-6AEC-4802-B35D-DEE3AE01B9FF}|CapaEntidad\\CapaEntidad.csproj|solutionrelative:capaentidad\\ordenentidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F8FDC3-D3A1-46C8-BD29-0755DCB6D981}|TecnicentroApp.UI\\TecnicentroApp.UI.csproj|C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\tecnicentroapp.ui\\views\\ordenes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34F8FDC3-D3A1-46C8-BD29-0755DCB6D981}|TecnicentroApp.UI\\TecnicentroApp.UI.csproj|solutionrelative:tecnicentroapp.ui\\views\\ordenes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F8FDC3-D3A1-46C8-BD29-0755DCB6D981}|TecnicentroApp.UI\\TecnicentroApp.UI.csproj|C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\tecnicentroapp.ui\\views\\ordenes\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34F8FDC3-D3A1-46C8-BD29-0755DCB6D981}|TecnicentroApp.UI\\TecnicentroApp.UI.csproj|solutionrelative:tecnicentroapp.ui\\views\\ordenes\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{017C4305-C14D-4286-9D36-C0788F67A215}|CapaDatos\\CapaDatos.csproj|C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\capadatos\\tecnicodatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{017C4305-C14D-4286-9D36-C0788F67A215}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\tecnicodatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F25E062-9A16-4560-9991-909373A7B56D}|CapaNegocio\\CapaNegocio.csproj|C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\capanegocio\\tecniconegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F25E062-9A16-4560-9991-909373A7B56D}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\tecniconegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5B3CAE3-6AEC-4802-B35D-DEE3AE01B9FF}|CapaEntidad\\CapaEntidad.csproj|C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\capaentidad\\tecnicoentidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5B3CAE3-6AEC-4802-B35D-DEE3AE01B9FF}|CapaEntidad\\CapaEntidad.csproj|solutionrelative:capaentidad\\tecnicoentidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F8FDC3-D3A1-46C8-BD29-0755DCB6D981}|TecnicentroApp.UI\\TecnicentroApp.UI.csproj|C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\tecnicentroapp.ui\\views\\ordenes\\nueva.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34F8FDC3-D3A1-46C8-BD29-0755DCB6D981}|TecnicentroApp.UI\\TecnicentroApp.UI.csproj|solutionrelative:tecnicentroapp.ui\\views\\ordenes\\nueva.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{017C4305-C14D-4286-9D36-C0788F67A215}|CapaDatos\\CapaDatos.csproj|C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\capadatos\\clientedatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{017C4305-C14D-4286-9D36-C0788F67A215}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\clientedatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F25E062-9A16-4560-9991-909373A7B56D}|CapaNegocio\\CapaNegocio.csproj|C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\capanegocio\\clientenegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F25E062-9A16-4560-9991-909373A7B56D}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\clientenegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F8FDC3-D3A1-46C8-BD29-0755DCB6D981}|TecnicentroApp.UI\\TecnicentroApp.UI.csproj|C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\tecnicentroapp.ui\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34F8FDC3-D3A1-46C8-BD29-0755DCB6D981}|TecnicentroApp.UI\\TecnicentroApp.UI.csproj|solutionrelative:tecnicentroapp.ui\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{017C4305-C14D-4286-9D36-C0788F67A215}|CapaDatos\\CapaDatos.csproj|C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\capadatos\\conexionbd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{017C4305-C14D-4286-9D36-C0788F67A215}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\conexionbd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5B3CAE3-6AEC-4802-B35D-DEE3AE01B9FF}|CapaEntidad\\CapaEntidad.csproj|C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\capaentidad\\clienteentidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5B3CAE3-6AEC-4802-B35D-DEE3AE01B9FF}|CapaEntidad\\CapaEntidad.csproj|solutionrelative:capaentidad\\clienteentidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{017C4305-C14D-4286-9D36-C0788F67A215}|CapaDatos\\CapaDatos.csproj|C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\capadatos\\usuariodatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{017C4305-C14D-4286-9D36-C0788F67A215}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\usuariodatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F8FDC3-D3A1-46C8-BD29-0755DCB6D981}|TecnicentroApp.UI\\TecnicentroApp.UI.csproj|C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\tecnicentroapp.ui\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34F8FDC3-D3A1-46C8-BD29-0755DCB6D981}|TecnicentroApp.UI\\TecnicentroApp.UI.csproj|solutionrelative:tecnicentroapp.ui\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F8FDC3-D3A1-46C8-BD29-0755DCB6D981}|TecnicentroApp.UI\\TecnicentroApp.UI.csproj|C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\tecnicentroapp.ui\\views\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34F8FDC3-D3A1-46C8-BD29-0755DCB6D981}|TecnicentroApp.UI\\TecnicentroApp.UI.csproj|solutionrelative:tecnicentroapp.ui\\views\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F25E062-9A16-4560-9991-909373A7B56D}|CapaNegocio\\CapaNegocio.csproj|C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\capanegocio\\usuarionegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F25E062-9A16-4560-9991-909373A7B56D}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\usuarionegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5B3CAE3-6AEC-4802-B35D-DEE3AE01B9FF}|CapaEntidad\\CapaEntidad.csproj|C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\capaentidad\\usuarioentidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5B3CAE3-6AEC-4802-B35D-DEE3AE01B9FF}|CapaEntidad\\CapaEntidad.csproj|solutionrelative:capaentidad\\usuarioentidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\TecnicentroApp.UI\\Web.config",
+              "RelativeDocumentMoniker": "TecnicentroApp.UI\\Web.config",
+              "ToolTip": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\TecnicentroApp.UI\\Web.config",
+              "RelativeToolTip": "TecnicentroApp.UI\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-04-18T01:59:04.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\TecnicentroApp.UI\\Views\\Web.config",
+              "RelativeDocumentMoniker": "TecnicentroApp.UI\\Views\\Web.config",
+              "ToolTip": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\TecnicentroApp.UI\\Views\\Web.config",
+              "RelativeToolTip": "TecnicentroApp.UI\\Views\\Web.config",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAIwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-04-18T01:58:16.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\TecnicentroApp.UI\\Views\\Ordenes\\Editar.cshtml",
+              "RelativeDocumentMoniker": "TecnicentroApp.UI\\Views\\Ordenes\\Editar.cshtml",
+              "ToolTip": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\TecnicentroApp.UI\\Views\\Ordenes\\Editar.cshtml",
+              "RelativeToolTip": "TecnicentroApp.UI\\Views\\Ordenes\\Editar.cshtml",
+              "ViewState": "AgIAABIBAAAAAAAAAAAIwC4BAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T21:21:55.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Detalle.cshtml",
+              "DocumentMoniker": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\TecnicentroApp.UI\\Views\\Ordenes\\Detalle.cshtml",
+              "RelativeDocumentMoniker": "TecnicentroApp.UI\\Views\\Ordenes\\Detalle.cshtml",
+              "ToolTip": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\TecnicentroApp.UI\\Views\\Ordenes\\Detalle.cshtml",
+              "RelativeToolTip": "TecnicentroApp.UI\\Views\\Ordenes\\Detalle.cshtml",
+              "ViewState": "AgIAAFsBAAAAAAAAAAAIwGwBAACUZgAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T19:51:33.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Nueva.cshtml",
+              "DocumentMoniker": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\TecnicentroApp.UI\\Views\\Ordenes\\Nueva.cshtml",
+              "RelativeDocumentMoniker": "TecnicentroApp.UI\\Views\\Ordenes\\Nueva.cshtml",
+              "ToolTip": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\TecnicentroApp.UI\\Views\\Ordenes\\Nueva.cshtml",
+              "RelativeToolTip": "TecnicentroApp.UI\\Views\\Ordenes\\Nueva.cshtml",
+              "ViewState": "AgIAAOIBAAAAAAAAAAAIwP4BAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T00:47:13.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TecnicoNegocio.cs",
+              "DocumentMoniker": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\CapaNegocio\\TecnicoNegocio.cs",
+              "RelativeDocumentMoniker": "CapaNegocio\\TecnicoNegocio.cs",
+              "ToolTip": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\CapaNegocio\\TecnicoNegocio.cs",
+              "RelativeToolTip": "CapaNegocio\\TecnicoNegocio.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T00:42:19.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TecnicoDatos.cs",
+              "DocumentMoniker": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\CapaDatos\\TecnicoDatos.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\TecnicoDatos.cs",
+              "ToolTip": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\CapaDatos\\TecnicoDatos.cs",
+              "RelativeToolTip": "CapaDatos\\TecnicoDatos.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAkwEgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T00:40:26.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\TecnicentroApp.UI\\Views\\Ordenes\\Index.cshtml",
+              "RelativeDocumentMoniker": "TecnicentroApp.UI\\Views\\Ordenes\\Index.cshtml",
+              "ToolTip": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\TecnicentroApp.UI\\Views\\Ordenes\\Index.cshtml",
+              "RelativeToolTip": "TecnicentroApp.UI\\Views\\Ordenes\\Index.cshtml",
+              "ViewState": "AgIAALQAAAAAAAAAAAAmwM4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T00:36:08.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrdenesController.cs",
+              "DocumentMoniker": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\TecnicentroApp.UI\\Controllers\\OrdenesController.cs",
+              "RelativeDocumentMoniker": "TecnicentroApp.UI\\Controllers\\OrdenesController.cs",
+              "ToolTip": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\TecnicentroApp.UI\\Controllers\\OrdenesController.cs",
+              "RelativeToolTip": "TecnicentroApp.UI\\Controllers\\OrdenesController.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAAwIQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T00:26:08.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\TecnicentroApp.UI\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "TecnicentroApp.UI\\App_Start\\RouteConfig.cs",
+              "ToolTip": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\TecnicentroApp.UI\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "TecnicentroApp.UI\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T00:32:02.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\TecnicentroApp.UI\\Views\\Login\\Index.cshtml",
+              "RelativeDocumentMoniker": "TecnicentroApp.UI\\Views\\Login\\Index.cshtml",
+              "ToolTip": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\TecnicentroApp.UI\\Views\\Login\\Index.cshtml",
+              "RelativeToolTip": "TecnicentroApp.UI\\Views\\Login\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-14T00:31:08.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\TecnicentroApp.UI\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "TecnicentroApp.UI\\Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\TecnicentroApp.UI\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "TecnicentroApp.UI\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAswDUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T00:29:02.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UsuarioNegocio.cs",
+              "DocumentMoniker": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\CapaNegocio\\UsuarioNegocio.cs",
+              "RelativeDocumentMoniker": "CapaNegocio\\UsuarioNegocio.cs",
+              "ToolTip": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\CapaNegocio\\UsuarioNegocio.cs",
+              "RelativeToolTip": "CapaNegocio\\UsuarioNegocio.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T00:26:48.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UsuarioDatos.cs",
+              "DocumentMoniker": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\CapaDatos\\UsuarioDatos.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\UsuarioDatos.cs",
+              "ToolTip": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\CapaDatos\\UsuarioDatos.cs",
+              "RelativeToolTip": "CapaDatos\\UsuarioDatos.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAYwCgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T00:25:50.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UsuarioEntidad.cs",
+              "DocumentMoniker": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\CapaEntidad\\UsuarioEntidad.cs",
+              "RelativeDocumentMoniker": "CapaEntidad\\UsuarioEntidad.cs",
+              "ToolTip": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\CapaEntidad\\UsuarioEntidad.cs",
+              "RelativeToolTip": "CapaEntidad\\UsuarioEntidad.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T00:25:21.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ClienteNegocio.cs",
+              "DocumentMoniker": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\CapaNegocio\\ClienteNegocio.cs",
+              "RelativeDocumentMoniker": "CapaNegocio\\ClienteNegocio.cs",
+              "ToolTip": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\CapaNegocio\\ClienteNegocio.cs",
+              "RelativeToolTip": "CapaNegocio\\ClienteNegocio.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAswCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T00:14:11.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrdenNegocio.cs",
+              "DocumentMoniker": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\CapaNegocio\\OrdenNegocio.cs",
+              "RelativeDocumentMoniker": "CapaNegocio\\OrdenNegocio.cs",
+              "ToolTip": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\CapaNegocio\\OrdenNegocio.cs",
+              "RelativeToolTip": "CapaNegocio\\OrdenNegocio.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAQwEMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T00:13:37.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ClienteDatos.cs",
+              "DocumentMoniker": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\CapaDatos\\ClienteDatos.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\ClienteDatos.cs",
+              "ToolTip": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\CapaDatos\\ClienteDatos.cs",
+              "RelativeToolTip": "CapaDatos\\ClienteDatos.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAAEkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T00:12:13.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrdenDatos.cs",
+              "DocumentMoniker": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\CapaDatos\\OrdenDatos.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\OrdenDatos.cs",
+              "ToolTip": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\CapaDatos\\OrdenDatos.cs",
+              "RelativeToolTip": "CapaDatos\\OrdenDatos.cs",
+              "ViewState": "AgIAAMcAAAAAAAAAAAAYwPoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T00:10:58.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ConexionBD.cs",
+              "DocumentMoniker": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\CapaDatos\\ConexionBD.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\ConexionBD.cs",
+              "ToolTip": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\CapaDatos\\ConexionBD.cs",
+              "RelativeToolTip": "CapaDatos\\ConexionBD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T00:10:07.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TecnicoEntidad.cs",
+              "DocumentMoniker": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\CapaEntidad\\TecnicoEntidad.cs",
+              "RelativeDocumentMoniker": "CapaEntidad\\TecnicoEntidad.cs",
+              "ToolTip": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\CapaEntidad\\TecnicoEntidad.cs",
+              "RelativeToolTip": "CapaEntidad\\TecnicoEntidad.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T00:07:33.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ClienteEntidad.cs",
+              "DocumentMoniker": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\CapaEntidad\\ClienteEntidad.cs",
+              "RelativeDocumentMoniker": "CapaEntidad\\ClienteEntidad.cs",
+              "ToolTip": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\CapaEntidad\\ClienteEntidad.cs",
+              "RelativeToolTip": "CapaEntidad\\ClienteEntidad.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T00:07:09.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrdenEntidad.cs",
+              "DocumentMoniker": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\CapaEntidad\\OrdenEntidad.cs",
+              "RelativeDocumentMoniker": "CapaEntidad\\OrdenEntidad.cs",
+              "ToolTip": "C:\\Users\\sehut\\OneDrive\\Desktop\\Sistema_Gestion_Infomes2\\TecnicentroApp.UI\\CapaEntidad\\OrdenEntidad.cs",
+              "RelativeToolTip": "CapaEntidad\\OrdenEntidad.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA9wCEAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T00:01:17.843Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+﻿@model CapaEntidad.OrdenEntidad
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Editar Orden #@Model.NumeroOrden — Tecnicentro Los Colores</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #f4f4f4;
+            color: #333;
+        }
+
+        .navbar {
+            background: #c0392b;
+            color: white;
+            padding: 14px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+            .navbar h1 {
+                font-size: 20px;
+            }
+
+            .navbar a {
+                color: white;
+                text-decoration: none;
+                background: rgba(255,255,255,0.2);
+                padding: 6px 14px;
+                border-radius: 4px;
+                font-size: 13px;
+            }
+
+                .navbar a:hover {
+                    background: rgba(255,255,255,0.35);
+                }
+
+        .contenido {
+            padding: 30px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            padding: 30px;
+            margin-bottom: 20px;
+        }
+
+        .card-titulo {
+            font-size: 15px;
+            font-weight: bold;
+            color: #c0392b;
+            border-bottom: 2px solid #c0392b;
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+        }
+
+        .fila {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 16px;
+        }
+
+        .campo {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+            .campo label {
+                font-size: 12px;
+                font-weight: bold;
+                color: #555;
+                text-transform: uppercase;
+            }
+
+            .campo input, .campo select, .campo textarea {
+                padding: 9px 12px;
+                border: 1px solid #ddd;
+                border-radius: 5px;
+                font-size: 14px;
+                font-family: 'Segoe UI', sans-serif;
+            }
+
+                .campo input:focus, .campo select:focus, .campo textarea:focus {
+                    outline: none;
+                    border-color: #c0392b;
+                }
+
+                .campo input[readonly] {
+                    background: #f9f9f9;
+                    color: #888;
+                }
+
+            .campo textarea {
+                resize: vertical;
+                min-height: 80px;
+            }
+
+        .checkboxes {
+            display: flex;
+            gap: 30px;
+            margin-top: 5px;
+        }
+
+            .checkboxes label {
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                font-size: 14px;
+                font-weight: normal;
+                text-transform: none;
+                color: #333;
+                cursor: pointer;
+            }
+
+            .checkboxes input[type=checkbox] {
+                width: 16px;
+                height: 16px;
+                accent-color: #c0392b;
+            }
+
+        .error-msg {
+            background: #fde8e8;
+            color: #c0392b;
+            padding: 12px 16px;
+            border-radius: 5px;
+            margin-bottom: 16px;
+            font-size: 14px;
+        }
+
+        .acciones {
+            display: flex;
+            gap: 12px;
+            justify-content: flex-end;
+            margin-top: 24px;
+        }
+
+        .btn-guardar {
+            background: #c0392b;
+            color: white;
+            padding: 10px 28px;
+            border: none;
+            border-radius: 5px;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+            .btn-guardar:hover {
+                background: #a93226;
+            }
+
+        .btn-cancelar {
+            background: #eee;
+            color: #555;
+            padding: 10px 28px;
+            border: none;
+            border-radius: 5px;
+            font-size: 14px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+            .btn-cancelar:hover {
+                background: #ddd;
+            }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <h1>🔧 Tecnicentro Los Colores</h1>
+        <div style="display:flex; align-items:center; gap:20px;">
+            <span style="font-size:13px; opacity:0.9;">
+                👤 @ViewBag.Usuario &nbsp;|&nbsp; @ViewBag.Rol
+            </span>
+            <a href="@Url.Action("Salir","Login")">Cerrar sesión</a>
+        </div>
+    </div>
+
+    <div class="contenido">
+
+        @using (Html.BeginForm("Editar", "Ordenes", FormMethod.Post))
+        {
+            @Html.Hidden("OrdenId", Model.OrdenId)
+            @Html.Hidden("ClienteId", Model.ClienteId)
+
+            if (ViewBag.Error != null)
+            {
+                <div class="error-msg">⚠️ @ViewBag.Error</div>
+            }
+
+            <!-- Info orden -->
+            <div class="card">
+                <div class="card-titulo">📋 Información de la Orden</div>
+                <div class="fila">
+                    <div class="campo">
+                        <label># Orden</label>
+                        <input type="text" value="@Model.NumeroOrden" readonly />
+                    </div>
+                    <div class="campo">
+                        <label>Fecha</label>
+                        <input type="text" value="@Model.Fecha" readonly />
+                    </div>
+                    <div class="campo">
+                        <label>Tipo de Servicio</label>
+                        @Html.DropDownList("TipoServicio",
+                            new SelectList(new[] {
+                                "Correctivo","Preventivo","Instalación","Garantía"
+                            }, Model.TipoServicio),
+                            new { @class = "" })
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cliente (solo lectura) -->
+            <div class="card">
+                <div class="card-titulo">👤 Cliente</div>
+                <div class="fila">
+                    <div class="campo">
+                        <label>Nombre / Empresa</label>
+                        <input type="text" value="@Model.NombreCliente" readonly />
+                    </div>
+                    <div class="campo">
+                        <label>Celular</label>
+                        <input type="text" value="@Model.Celular" readonly />
+                    </div>
+                    <div class="campo">
+                        <label>Ciudad</label>
+                        <input type="text" value="@Model.Ciudad" readonly />
+                    </div>
+                </div>
+            </div>
+
+            <!-- Servicio -->
+            <div class="card">
+                <div class="card-titulo">🔧 Servicio</div>
+                <div class="fila">
+                    <div class="campo">
+                        <label>Técnico asignado</label>
+                        @Html.DropDownList("TecnicoId",
+                            new SelectList(
+                                ViewBag.Tecnicos as List<CapaEntidad.TecnicoEntidad>,
+                                "TecnicoId", "Nombre", Model.TecnicoId),
+                            new { @class = "" })
+                    </div>
+                    <div class="campo">
+                        <label>Descripción del servicio</label>
+                        @Html.TextArea("DescripcionServicio", Model.DescripcionServicio,
+                            new { placeholder = "Describa el servicio..." })
+                    </div>
+                </div>
+                <div class="fila">
+                    <div class="campo">
+                        <label>Observaciones</label>
+                        @Html.TextArea("Observaciones", Model.Observaciones,
+                            new { placeholder = "Observaciones adicionales..." })
+                    </div>
+                </div>
+                <div class="fila">
+                    <div class="campo">
+                        <label>Opciones</label>
+                        <div class="checkboxes">
+                            <label>
+                                @Html.CheckBox("GeneraFactura", Model.GeneraFactura)
+                                Genera Factura
+                            </label>
+                            <label>
+                                @Html.CheckBox("GeneraGarantia", Model.GeneraGarantia)
+                                Genera Garantía
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="acciones">
+                <a class="btn-cancelar"
+                   href="@Url.Action("Detalle","Ordenes", new { id = Model.OrdenId })">
+                    Cancelar
+                </a>
+                <button type="submit" class="btn-guardar">💾 Guardar cambios</button>
+            </div>
+        }
+    </div>
+
+</body>
+</html>

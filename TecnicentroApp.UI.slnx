@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CapaDatos/CapaDatos.csproj" Id="017c4305-c14d-4286-9d36-c0788f67a215" />
+  <Project Path="CapaEntidad/CapaEntidad.csproj" Id="d5b3cae3-6aec-4802-b35d-dee3ae01b9ff" />
+  <Project Path="CapaNegocio/CapaNegocio.csproj" Id="5f25e062-9a16-4560-9991-909373a7b56d" />
+  <Project Path="TecnicentroApp.UI/TecnicentroApp.UI.csproj" Id="34f8fdc3-d3a1-46c8-bd29-0755dcb6d981" />
+</Solution>

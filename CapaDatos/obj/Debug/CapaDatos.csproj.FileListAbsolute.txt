@@ -1,0 +1,11 @@
+C:\Users\sehut\OneDrive\Desktop\Sistema_Gestion_Infomes2\TecnicentroApp.UI\CapaDatos\bin\Debug\CapaDatos.dll
+C:\Users\sehut\OneDrive\Desktop\Sistema_Gestion_Infomes2\TecnicentroApp.UI\CapaDatos\bin\Debug\CapaDatos.pdb
+C:\Users\sehut\OneDrive\Desktop\Sistema_Gestion_Infomes2\TecnicentroApp.UI\CapaDatos\bin\Debug\CapaEntidad.dll
+C:\Users\sehut\OneDrive\Desktop\Sistema_Gestion_Infomes2\TecnicentroApp.UI\CapaDatos\bin\Debug\CapaEntidad.pdb
+C:\Users\sehut\OneDrive\Desktop\Sistema_Gestion_Infomes2\TecnicentroApp.UI\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\sehut\OneDrive\Desktop\Sistema_Gestion_Infomes2\TecnicentroApp.UI\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\sehut\OneDrive\Desktop\Sistema_Gestion_Infomes2\TecnicentroApp.UI\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+C:\Users\sehut\OneDrive\Desktop\Sistema_Gestion_Infomes2\TecnicentroApp.UI\CapaDatos\obj\Debug\CapaDatos.dll
+C:\Users\sehut\OneDrive\Desktop\Sistema_Gestion_Infomes2\TecnicentroApp.UI\CapaDatos\obj\Debug\CapaDatos.pdb
+C:\Users\sehut\OneDrive\Desktop\Sistema_Gestion_Infomes2\TecnicentroApp.UI\CapaDatos\bin\Debug\System.Data.SqlClient.dll
+C:\Users\sehut\OneDrive\Desktop\Sistema_Gestion_Infomes2\TecnicentroApp.UI\CapaDatos\bin\Debug\System.Data.SqlClient.xml

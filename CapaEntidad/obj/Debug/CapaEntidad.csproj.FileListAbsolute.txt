@@ -1,0 +1,6 @@
+C:\Users\sehut\OneDrive\Desktop\Sistema_Gestion_Infomes2\TecnicentroApp.UI\CapaEntidad\bin\Debug\CapaEntidad.dll
+C:\Users\sehut\OneDrive\Desktop\Sistema_Gestion_Infomes2\TecnicentroApp.UI\CapaEntidad\bin\Debug\CapaEntidad.pdb
+C:\Users\sehut\OneDrive\Desktop\Sistema_Gestion_Infomes2\TecnicentroApp.UI\CapaEntidad\obj\Debug\CapaEntidad.csproj.AssemblyReference.cache
+C:\Users\sehut\OneDrive\Desktop\Sistema_Gestion_Infomes2\TecnicentroApp.UI\CapaEntidad\obj\Debug\CapaEntidad.csproj.CoreCompileInputs.cache
+C:\Users\sehut\OneDrive\Desktop\Sistema_Gestion_Infomes2\TecnicentroApp.UI\CapaEntidad\obj\Debug\CapaEntidad.dll
+C:\Users\sehut\OneDrive\Desktop\Sistema_Gestion_Infomes2\TecnicentroApp.UI\CapaEntidad\obj\Debug\CapaEntidad.pdb

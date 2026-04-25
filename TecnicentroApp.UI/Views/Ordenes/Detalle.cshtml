@@ -1,0 +1,667 @@
+﻿@model CapaEntidad.OrdenEntidad
+@{
+    Layout = null;
+    bool esTecnico = ViewBag.Rol == "Tecnico";
+    bool abierta = Model.Estado == "Abierta";
+    bool enProceso = Model.Estado == "En Proceso";
+    bool cerrada = Model.Estado == "Cerrada";
+}
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Orden #@Model.NumeroOrden — Tecnicentro Los Colores</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #f4f4f4;
+            color: #333;
+        }
+
+        .navbar {
+            background: #c0392b;
+            color: white;
+            padding: 14px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+            .navbar h1 {
+                font-size: 20px;
+            }
+
+            .navbar a {
+                color: white;
+                text-decoration: none;
+                background: rgba(255,255,255,0.2);
+                padding: 6px 14px;
+                border-radius: 4px;
+                font-size: 13px;
+            }
+
+                .navbar a:hover {
+                    background: rgba(255,255,255,0.35);
+                }
+
+        .contenido {
+            padding: 30px;
+            max-width: 960px;
+            margin: 0 auto;
+        }
+
+        .acciones-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+            .acciones-top h2 {
+                font-size: 18px;
+                color: #555;
+            }
+
+        .btn-group {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 9px 18px;
+            border: none;
+            border-radius: 5px;
+            font-size: 13px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-volver {
+            background: #eee;
+            color: #555;
+        }
+
+            .btn-volver:hover {
+                background: #ddd;
+            }
+
+        .btn-imprimir {
+            background: #2980b9;
+            color: white;
+        }
+
+            .btn-imprimir:hover {
+                background: #2471a3;
+            }
+
+        .btn-proceso {
+            background: #f39c12;
+            color: white;
+        }
+
+            .btn-proceso:hover {
+                background: #d68910;
+            }
+
+        .btn-cerrar {
+            background: #27ae60;
+            color: white;
+        }
+
+            .btn-cerrar:hover {
+                background: #1e8449;
+            }
+
+        .btn-editar {
+            background: #8e44ad;
+            color: white;
+        }
+
+            .btn-editar:hover {
+                background: #7d3c98;
+            }
+
+        .btn-cancelar-orden {
+            background: #c0392b;
+            color: white;
+        }
+
+            .btn-cancelar-orden:hover {
+                background: #a93226;
+            }
+
+        .card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            padding: 24px;
+            margin-bottom: 20px;
+        }
+
+        .card-titulo {
+            font-size: 15px;
+            font-weight: bold;
+            color: #c0392b;
+            border-bottom: 2px solid #c0392b;
+            padding-bottom: 8px;
+            margin-bottom: 18px;
+        }
+
+        .fila {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 14px;
+        }
+
+        .campo {
+            flex: 1;
+        }
+
+            .campo label {
+                font-size: 11px;
+                font-weight: bold;
+                color: #888;
+                text-transform: uppercase;
+                display: block;
+                margin-bottom: 4px;
+            }
+
+            .campo span {
+                font-size: 14px;
+                color: #333;
+                display: block;
+                background: #f9f9f9;
+                padding: 8px 12px;
+                border-radius: 5px;
+                border: 1px solid #eee;
+                min-height: 36px;
+            }
+
+            .campo textarea {
+                width: 100%;
+                padding: 9px 12px;
+                border: 1px solid #ddd;
+                border-radius: 5px;
+                font-size: 14px;
+                min-height: 100px;
+                font-family: 'Segoe UI', sans-serif;
+                resize: vertical;
+            }
+
+                .campo textarea:focus {
+                    outline: none;
+                    border-color: #c0392b;
+                }
+
+            .campo input[type=text] {
+                width: 100%;
+                padding: 9px 12px;
+                border: 1px solid #ddd;
+                border-radius: 5px;
+                font-size: 14px;
+                font-family: 'Segoe UI', sans-serif;
+            }
+
+            .campo input:focus {
+                outline: none;
+                border-color: #c0392b;
+            }
+
+        .badge {
+            padding: 4px 14px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        .badge-abierta {
+            background: #d5f5e3;
+            color: #1e8449;
+        }
+
+        .badge-cerrada {
+            background: #f2f3f4;
+            color: #717d7e;
+        }
+
+        .badge-proceso {
+            background: #fef9e7;
+            color: #b7950b;
+        }
+
+        .badge-cancelada {
+            background: #fadbd8;
+            color: #c0392b;
+        }
+
+        @@media print {
+            .no-print {
+                display: none !important;
+            }
+
+            body {
+                background: white;
+                -webkit-print-color-adjust: exact;
+            }
+
+            .contenido {
+                padding: 0;
+                max-width: 100%;
+            }
+
+            .card {
+                box-shadow: none;
+                border: 1px solid #999;
+                margin-bottom: 8px;
+                padding: 12px;
+                page-break-inside: avoid;
+            }
+
+            .card-titulo {
+                font-size: 13px;
+                color: #000;
+                border-bottom: 2px solid #000;
+            }
+
+            .campo span {
+                background: white;
+                border: 1px solid #ccc;
+                font-size: 12px;
+            }
+
+            .firma-box {
+                border: 1px solid #999;
+                height: 80px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                background: white;
+            }
+
+                .firma-box img {
+                    max-height: 75px;
+                }
+
+            .encabezado-reporte {
+                display: block !important;
+            }
+
+            @@page {
+                margin: 1cm;
+            }
+        }
+
+        .encabezado-reporte {
+            display: none;
+            text-align: center;
+            margin-bottom: 16px;
+        }
+
+        .firma-seccion {
+            display: flex;
+            gap: 40px;
+            margin-top: 10px;
+        }
+
+        .firma-item {
+            flex: 1;
+            text-align: center;
+        }
+
+            .firma-item label {
+                font-size: 11px;
+                font-weight: bold;
+                color: #888;
+                text-transform: uppercase;
+                display: block;
+                margin-bottom: 6px;
+            }
+
+        .firma-box {
+            border: 1px solid #ddd;
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 5px;
+            background: #fafafa;
+        }
+
+            .firma-box img {
+                max-height: 75px;
+            }
+
+            .firma-box span {
+                color: #bbb;
+                font-size: 13px;
+            }
+    </style>
+</head>
+<body>
+
+    <div class="navbar no-print">
+        <h1>🔧 Tecnicentro Los Colores</h1>
+        <div style="display:flex; align-items:center; gap:20px;">
+            <span style="font-size:13px;opacity:0.9;">👤 @ViewBag.Usuario &nbsp;|&nbsp; @ViewBag.Rol</span>
+            <a href="@Url.Action("Salir","Login")">Cerrar sesión</a>
+        </div>
+    </div>
+
+    <div class="contenido">
+
+        <!-- Encabezado solo en impresión -->
+        <div class="encabezado-reporte">
+            <div style="display:flex; align-items:center;
+                    justify-content:space-between; margin-bottom:10px;">
+                <img src="data:image/png;base64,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"
+                     style="height:60px;" alt="Tecnicentro Los Colores" />
+                <div style="text-align:right;">
+                    <div style="font-size:13px; color:#555;">Informe Técnico de Servicio</div>
+                    <div style="font-size:18px; font-weight:bold;">FR-501</div>
+                </div>
+            </div>
+            <div style="background:#c0392b; color:white; padding:6px 12px;
+                    border-radius:4px; font-size:12px; margin-bottom:10px;">
+                Orden #@Model.NumeroOrden &nbsp;|&nbsp;
+                Fecha: @Model.Fecha &nbsp;|&nbsp;
+                Estado: @Model.Estado
+            </div>
+        </div>
+
+        <!-- Acciones -->
+        <div class="acciones-top no-print">
+            <h2>Orden de Trabajo #@Model.NumeroOrden</h2>
+            <div class="btn-group">
+                <a class="btn btn-volver" href="@Url.Action("Index","Ordenes")">← Volver</a>
+                <button class="btn btn-imprimir" onclick="window.print()">🖨️ Imprimir FR-501</button>
+
+                @if (esTecnico && abierta)
+                {
+                    using (Html.BeginForm("CambiarEstado", "Ordenes", FormMethod.Post,
+                        new { style = "display:inline" }))
+                    {
+                        @Html.Hidden("ordenId", Model.OrdenId)
+                        @Html.Hidden("nuevoEstado", "En Proceso")
+                        @Html.Hidden("trabajoRealizado", "")
+                        @Html.Hidden("nombreRecibe", "")
+                        @Html.Hidden("tipoMaquina", "")
+                        @Html.Hidden("numeroSerial", "")
+                        @Html.Hidden("marcaMaquina", "")
+                        <button type="submit" class="btn btn-proceso">▶ Iniciar servicio</button>
+                    }
+                }
+
+                @if (!esTecnico && !cerrada)
+                {
+                    <a class="btn btn-editar"
+                       href="@Url.Action("Editar","Ordenes", new { id = Model.OrdenId })">
+                        ✏️ Editar orden
+                    </a>
+                    using (Html.BeginForm("CambiarEstado", "Ordenes", FormMethod.Post,
+                        new
+                        {
+                            style = "display:inline",
+                            onsubmit = "return confirm('¿Está seguro de cancelar esta orden?')"
+                        }))
+                    {
+                        @Html.Hidden("ordenId", Model.OrdenId)
+                        @Html.Hidden("nuevoEstado", "Cancelada")
+                        @Html.Hidden("trabajoRealizado", "")
+                        @Html.Hidden("nombreRecibe", "")
+                        @Html.Hidden("tipoMaquina", "")
+                        @Html.Hidden("numeroSerial", "")
+                        @Html.Hidden("marcaMaquina", "")
+                        <button type="submit" class="btn btn-cancelar-orden">❌ Cancelar orden</button>
+                    }
+                }
+            </div>
+        </div>
+
+        <!-- Info orden -->
+        <div class="card">
+            <div class="card-titulo">📋 Información de la Orden</div>
+            <div class="fila">
+                <div class="campo">
+                    <label># Orden</label>
+                    <span>@Model.NumeroOrden</span>
+                </div>
+                <div class="campo">
+                    <label>Fecha</label>
+                    <span>@Model.Fecha</span>
+                </div>
+                <div class="campo">
+                    <label>Tipo de Servicio</label>
+                    <span>@Model.TipoServicio</span>
+                </div>
+                <div class="campo">
+                    <label>Estado</label>
+                    <span>
+                        <span class="badge
+                        @(abierta ? "badge-abierta" :
+                          enProceso ? "badge-proceso" :
+                          cerrada ? "badge-cerrada" : "badge-cancelada")">
+                            @Model.Estado
+                        </span>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cliente -->
+        <div class="card">
+            <div class="card-titulo">👤 Cliente</div>
+            <div class="fila">
+                <div class="campo">
+                    <label>Nombre / Empresa</label>
+                    <span>@Model.NombreCliente</span>
+                </div>
+                <div class="campo">
+                    <label>NIT / Cédula</label>
+                    <span>@Model.NIT</span>
+                </div>
+                <div class="campo">
+                    <label>Celular</label>
+                    <span>@Model.Celular</span>
+                </div>
+            </div>
+            <div class="fila">
+                <div class="campo">
+                    <label>Ciudad</label>
+                    <span>@Model.Ciudad</span>
+                </div>
+                <div class="campo">
+                    <label>Dirección</label>
+                    <span>@Model.Direccion</span>
+                </div>
+                <div class="campo">
+                    <label>Email</label>
+                    <span>@Model.Email</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Servicio -->
+        <div class="card">
+            <div class="card-titulo">🔧 Servicio</div>
+            <div class="fila">
+                <div class="campo">
+                    <label>Técnico asignado</label>
+                    <span>@Model.NombreTecnico</span>
+                </div>
+                <div class="campo">
+                    <label>Genera Factura</label>
+                    <span>@(Model.GeneraFactura ? "Sí" : "No")</span>
+                </div>
+                <div class="campo">
+                    <label>Genera Garantía</label>
+                    <span>@(Model.GeneraGarantia ? "Sí" : "No")</span>
+                </div>
+            </div>
+            <div class="fila">
+                <div class="campo">
+                    <label>Tipo de Máquina</label>
+                    <span>@Model.TipoMaquina</span>
+                </div>
+                <div class="campo">
+                    <label>Marca</label>
+                    <span>@Model.MarcaMaquina</span>
+                </div>
+                <div class="campo">
+                    <label>Número de Serial</label>
+                    <span>@Model.NumeroSerial</span>
+                </div>
+            </div>
+            <div class="fila">
+                <div class="campo">
+                    <label>Descripción del servicio solicitado</label>
+                    <span style="min-height:60px;">@Model.DescripcionServicio</span>
+                </div>
+            </div>
+            <div class="fila">
+                <div class="campo">
+                    <label>Observaciones</label>
+                    <span style="min-height:60px;">@Model.Observaciones</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Trabajo realizado -->
+        <div class="card">
+            <div class="card-titulo">✅ Trabajo Realizado</div>
+
+            @if (cerrada)
+            {
+                <div class="fila">
+                    <div class="campo">
+                        <label>Tipo de Máquina</label>
+                        <span>@Model.TipoMaquina</span>
+                    </div>
+                    <div class="campo">
+                        <label>Marca</label>
+                        <span>@Model.MarcaMaquina</span>
+                    </div>
+                    <div class="campo">
+                        <label>Número de Serial</label>
+                        <span>@Model.NumeroSerial</span>
+                    </div>
+                </div>
+                <div class="fila">
+                    <div class="campo">
+                        <label>Descripción del trabajo realizado</label>
+                        <span style="min-height:80px;">@Model.TrabajoRealizado</span>
+                    </div>
+                </div>
+            }
+            else if (enProceso)
+            {
+                using (Html.BeginForm("CambiarEstado", "Ordenes", FormMethod.Post))
+                {
+                    @Html.Hidden("ordenId", Model.OrdenId)
+                    @Html.Hidden("nuevoEstado", "Cerrada")
+
+                    <div class="fila">
+                        <div class="campo">
+                            <label>Tipo de Máquina</label>
+                            <input type="text" name="tipoMaquina"
+                                   value="@Model.TipoMaquina"
+                                   placeholder="Ej: Compresor, Soldadora..." />
+                        </div>
+                        <div class="campo">
+                            <label>Marca</label>
+                            <input type="text" name="marcaMaquina"
+                                   value="@Model.MarcaMaquina"
+                                   placeholder="Ej: Bosch, Dewalt..." />
+                        </div>
+                        <div class="campo">
+                            <label>Número de Serial</label>
+                            <input type="text" name="numeroSerial"
+                                   value="@Model.NumeroSerial"
+                                   placeholder="Número de serial de la máquina" />
+                        </div>
+                    </div>
+                    <div class="fila">
+                        <div class="campo">
+                            <label>Descripción del trabajo realizado *</label>
+                            <textarea name="trabajoRealizado"
+                                      placeholder="Describa detalladamente el trabajo realizado...">@Model.TrabajoRealizado</textarea>
+                        </div>
+                    </div>
+                    <div class="fila">
+                        <div class="campo">
+                            <label>Nombre de quien recibe el servicio *</label>
+                            <input type="text" name="nombreRecibe"
+                                   value="@Model.NombreRecibe"
+                                   placeholder="Nombre completo de quien recibe" />
+                        </div>
+                    </div>
+                    <div style="display:flex; justify-content:flex-end; margin-top:10px;">
+                        <button type="submit" class="btn btn-cerrar no-print">
+                            ✔ Dar por terminada la orden
+                        </button>
+                    </div>
+                }
+            }
+            else
+            {
+                <p style="color:#aaa; font-size:13px;">
+                    El trabajo realizado se registra cuando la orden está En Proceso.
+                </p>
+            }
+
+            @if (cerrada)
+            {
+                <div class="fila" style="margin-top:14px;">
+                    <div class="campo">
+                        <label>Recibido por</label>
+                        <span>@Model.NombreRecibe</span>
+                    </div>
+                    <div class="campo">
+                        <label>Fecha de cierre</label>
+                        <span>@(Model.FechaCierre.HasValue ? Model.FechaCierre.Value.ToString("dd/MM/yyyy HH:mm") : "")</span>
+                    </div>
+                </div>
+
+                <div class="firma-seccion" style="margin-top:20px;">
+                    <div class="firma-item">
+                        <label>Firma del Técnico</label>
+                        <div class="firma-box">
+                            @if (!string.IsNullOrEmpty(ViewBag.FirmaTecnico as string))
+                            {
+                                <img src="@ViewBag.FirmaTecnico" alt="Firma técnico" />
+                            }
+                            else
+                            {
+                                <span>Sin firma registrada</span>
+                            }
+                        </div>
+                        <div style="border-top:1px solid #999; margin-top:6px;
+                                padding-top:4px; font-size:11px; color:#666;">
+                            @Model.NombreTecnico
+                        </div>
+                    </div>
+                    <div class="firma-item">
+                        <label>Recibido por</label>
+                        <div class="firma-box">
+                            <span style="font-size:14px;color:#333;">@Model.NombreRecibe</span>
+                        </div>
+                        <div style="border-top:1px solid #999; margin-top:6px;
+                                padding-top:4px; font-size:11px; color:#666;">
+                            @(Model.FechaCierre.HasValue ? Model.FechaCierre.Value.ToString("dd/MM/yyyy HH:mm") : "")
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+
+    </div>
+</body>
+</html>
